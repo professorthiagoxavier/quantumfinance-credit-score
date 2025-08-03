@@ -1,0 +1,52 @@
+# Model hyperparameters
+model:
+  type: "RandomForestClassifier"
+  random_state: 42
+  n_estimators: 100
+  max_depth: 10
+  min_samples_split: 2
+  min_samples_leaf: 1
+
+# Data preprocessing
+preprocessing:
+  test_size: 0.2
+  random_state: 42
+  target_column: "Credit_Mix"
+  
+# Feature engineering
+features:
+  categorical_columns:
+    - "Occupation"
+    - "Payment_of_Min_Amount"
+    - "Payment_Behaviour"
+    - "Credit_History_Age"
+  
+  numerical_columns:
+    - "Age"
+    - "Annual_Income"
+    - "Monthly_Inhand_Salary"
+    - "Num_Bank_Accounts"
+    - "Num_Credit_Card"
+    - "Interest_Rate"
+    - "Num_of_Loan"
+    - "Delay_from_due_date"
+    - "Num_of_Delayed_Payment"
+    - "Changed_Credit_Limit"
+    - "Num_Credit_Inquiries"
+    - "Outstanding_Debt"
+    - "Credit_Utilization_Ratio"
+    - "Total_EMI_per_month"
+    - "Amount_invested_monthly"
+    - "Monthly_Balance"
+
+# API settings
+api:
+  host: "0.0.0.0"
+  port: 8000
+  debug: false
+  workers: 1
+
+# MLflow settings
+mlflow:
+  tracking_uri: "sqlite:///mlflow.db"
+  experiment_name: "credit_score_classification" 

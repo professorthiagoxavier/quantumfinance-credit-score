@@ -1,0 +1,36 @@
+{
+  "model_version": "model_v1_20250803_150413",
+  "model_type": "RandomForestClassifier",
+  "training_timestamp": "20250803_150413",
+  "mlflow_run_id": "71ecc06232954388a04bf44a55c58648",
+  "feature_names": [
+    "Occupation",
+    "Payment_of_Min_Amount",
+    "Payment_Behaviour",
+    "Credit_History_Age",
+    "Age",
+    "Annual_Income",
+    "Monthly_Inhand_Salary",
+    "Num_Bank_Accounts",
+    "Num_Credit_Card",
+    "Interest_Rate",
+    "Num_of_Loan",
+    "Delay_from_due_date",
+    "Num_of_Delayed_Payment",
+    "Changed_Credit_Limit",
+    "Num_Credit_Inquiries",
+    "Outstanding_Debt",
+    "Credit_Utilization_Ratio",
+    "Total_EMI_per_month",
+    "Amount_invested_monthly",
+    "Monthly_Balance"
+  ],
+  "target_classes": [
+    "Bad",
+    "Good",
+    "Standard",
+    "Unknown"
+  ],
+  "model_path": "models/model_v1_20250803_150413.joblib",
+  "preprocessing_path": "models/model_v1_20250803_150413_preprocessing.json"
+}

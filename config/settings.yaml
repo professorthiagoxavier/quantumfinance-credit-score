@@ -1,0 +1,30 @@
+# Project settings
+project:
+  name: "quantumfinance-credit-score"
+  version: "1.0.0"
+  description: "Credit Score Classification Model for QuantumFinance Partners"
+
+# Data paths
+paths:
+  raw_data: "data/raw/credit_score.csv"
+  processed_data: "data/processed/"
+  models: "models/"
+  experiments: "experiments/"
+
+# Security settings
+security:
+  secret_key: "your-secret-key-here-change-in-production"
+  algorithm: "HS256"
+  access_token_expire_minutes: 30
+  
+# Rate limiting
+rate_limit:
+  requests_per_minute: 60
+  burst_size: 10
+
+# Model settings
+model_settings:
+  version: "v1"
+  description: "Random Forest Classifier for Credit Score Prediction"
+  input_features: 16
+  output_classes: 3  # Poor, Standard, Good 
